@@ -1,0 +1,10 @@
+[package]
+name = "dhcptest"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+critical-section = { version = "1.2", features = ["std"] }
+dhcproto = "0.14"
+rand = "0.9"
+socket2 = { version = "0.6", features = ["all"] }
